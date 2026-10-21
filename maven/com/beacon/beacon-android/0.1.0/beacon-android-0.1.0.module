@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.beacon",
+    "module": "beacon-android",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging",
+          "version": {
+            "requires": "24.1.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "beacon-android-0.1.0.aar",
+          "url": "beacon-android-0.1.0.aar",
+          "size": 101739,
+          "sha512": "270126089c9a419b51ad04cd1b5005691da0fa71162ea5da719c1cb586dff5f225a441f15ad028a5b639b612986dd3fc9208c1d75103c8fc33737549a69439c4",
+          "sha256": "7c9edd9a01914a2f7ffea64c15b2f98034dcaed17826d21102ef81a581c3ce0e",
+          "sha1": "e50bdc1777a3d535fc16ce58f8b058b75cb0e3ac",
+          "md5": "63a8f187d88b0a477cd0a74e983b8202"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging",
+          "version": {
+            "requires": "24.1.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "beacon-android-0.1.0.aar",
+          "url": "beacon-android-0.1.0.aar",
+          "size": 101739,
+          "sha512": "270126089c9a419b51ad04cd1b5005691da0fa71162ea5da719c1cb586dff5f225a441f15ad028a5b639b612986dd3fc9208c1d75103c8fc33737549a69439c4",
+          "sha256": "7c9edd9a01914a2f7ffea64c15b2f98034dcaed17826d21102ef81a581c3ce0e",
+          "sha1": "e50bdc1777a3d535fc16ce58f8b058b75cb0e3ac",
+          "md5": "63a8f187d88b0a477cd0a74e983b8202"
+        }
+      ]
+    }
+  ]
+}
