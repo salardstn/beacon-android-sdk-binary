@@ -24,12 +24,12 @@ dependencyResolutionManagement {
 
 // app/build.gradle.kts
 dependencies {
-    implementation("com.beacon:beacon-android:0.1.0")
+    implementation("com.beacon:beacon-android:0.1.1")
 }
 ```
 
 In Groovy (`settings.gradle`), use `maven { url 'https://raw.githubusercontent.com/salardstn/beacon-android-sdk-binary/main/maven' }`
-and `implementation 'com.beacon:beacon-android:0.1.0'`.
+and `implementation 'com.beacon:beacon-android:0.1.1'`.
 
 ## Documentation
 
